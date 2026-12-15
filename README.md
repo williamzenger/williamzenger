@@ -35,6 +35,4 @@ Projects demonstrating practical IT, data and automation skills:
 
 Building a career in the Australian technology industry, with interests in IT support, business systems, data analytics and digital transformation.
 
-Based in Brisbane Australia 
-
 📫 Contact: williamzenger@gmail.com
